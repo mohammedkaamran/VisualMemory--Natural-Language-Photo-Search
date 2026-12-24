@@ -1,0 +1,27 @@
+﻿# Python environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Dataset and uploaded images
+data/*
+!data/.gitkeep
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Vector database
+chroma_db/
+
+# Editor files
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
